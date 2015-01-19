@@ -44,4 +44,7 @@ Other command line options:
 ```
 
 
+## Tech notes
+* Set up and tear down calls - JSON or form params? Need to include consumer name and provider state name.
+* Set up and tear down calls need to be done even when there is no provider state, so that the global state for that consumer can be set up/torn won.
 
