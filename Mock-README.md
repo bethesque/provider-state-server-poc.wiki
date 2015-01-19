@@ -1,5 +1,13 @@
 # Pact Verification with Javascript (Node?)
 
+## Features
+* Verify a pact at a given URL (filesystem or remote via HTTP)
+* Define "set-up" for a provider state
+* Define "tear-down" for a provider state
+* Define "set-up" for all provider states
+* Define "tear-down" for all provider states
+
+
 ## Usage
 
 * Add the following npm packages to the package.json
