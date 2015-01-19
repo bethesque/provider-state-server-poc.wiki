@@ -10,8 +10,8 @@
 ## Usage
 
 * Add the following npm packages to the package.json
- * pact-verify npm package (packaged Ruby executable)
- * pact-provider-state-server npm package ("server" or "service"???)
+ * pact-verify (packaged Ruby executable)
+ * pact-provider-state-server ("server" or "service"???)
 
 * Create a provider state server (this will be responsible for setting up the test data on the server under test so that it responds the way that the consumer expects it to)
  * Create a spec/pact-helper.js file
